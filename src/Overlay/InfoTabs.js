@@ -29,6 +29,9 @@ const TabExampleBasic = (props) => {
               <div style={{"text-wrap": "nowrap"}}>
                 <span className='small_type link_type' onClick={() => { props.setimageCreditModal(true) }}>image credits</span> | <span className='small_type link_type' onClick={() => { props.setsourcesModal(true) }}>data credits</span>
               </div>
+              <div style={{"text-wrap": "nowrap"}}>
+                contact: <a href="mailto:scientificviz.lab@gmail.com">scientificviz.lab@gmail.com</a>
+              </div>
             </div>
           }
           {
