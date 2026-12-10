@@ -57,7 +57,7 @@ function EndGrid(props) {
 
                 <div className='end_credit_dropup small_type' >
                     <div style={{"text-wrap": "nowrap"}}>
-                        <span className='small_type link_type' onClick={() => { props.setimageCreditModal(true) }}>image credits</span> | <span className='small_type link_type' onClick={() => { props.setsourcesModal(true) }}>data credits</span>
+                        <span className='small_type link_type' onClick={() => { props.setimageCreditModal(true) }}>image credits</span> | <span className='small_type link_type' onClick={() => { props.setsourcesModal(true) }}>data credits</span> | <a className='small_type' href="mailto:scientificviz.lab@gmail.com">contact</a>
                     </div>
                 </div>
 
